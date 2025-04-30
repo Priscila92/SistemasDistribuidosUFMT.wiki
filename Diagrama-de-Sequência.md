@@ -1,4 +1,16 @@
-[![](https://mermaid.ink/img/pako:eNqFUktuwjAQvYrlNZCStKFkgdSWdlcJKVtvBnuSWErs4A8SRTlNFz0IF6shCg1s6tX4zZt58ztSrgXSjFrceVQc1xJKAw1TH0Yrh0pMV6sczR5NRjZGc2_AkBez83Kvmeo9ZBpIZAjIyBotN_L0c_rWRGg70C1TtdYtyX2Lpo9kioTX2yOhXCoesskvuGH0OgPpXgWuKqGIm_rfaonKrQEbrTLy6i3_64FswHAJNVNj1n1H_5BHVW38tpaj_JZOaIOmASnClI_ndhh1FTbIaBZMgQX42jHKVBeo4J3OD4rTzBmPE-pbAW5YCs0KqO0VfRfSaXMFaw0Cw_dI3aE9r7SU1oWUXKtClmfcmzrAlXOtzaLo7J6V0lV-O-O6iawUFRhX7ZdplMbpM8QJposEnpJE8O18-VzEj_NCLB7mMdCum1C86H_293M5o-4X_TDQjw?type=png)](https://mermaid.live/edit#pako:eNqFUktuwjAQvYrlNZCStKFkgdSWdlcJKVtvBnuSWErs4A8SRTlNFz0IF6shCg1s6tX4zZt58ztSrgXSjFrceVQc1xJKAw1TH0Yrh0pMV6sczR5NRjZGc2_AkBez83Kvmeo9ZBpIZAjIyBotN_L0c_rWRGg70C1TtdYtyX2Lpo9kioTX2yOhXCoesskvuGH0OgPpXgWuKqGIm_rfaonKrQEbrTLy6i3_64FswHAJNVNj1n1H_5BHVW38tpaj_JZOaIOmASnClI_ndhh1FTbIaBZMgQX42jHKVBeo4J3OD4rTzBmPE-pbAW5YCs0KqO0VfRfSaXMFaw0Cw_dI3aE9r7SU1oWUXKtClmfcmzrAlXOtzaLo7J6V0lV-O-O6iawUFRhX7ZdplMbpM8QJposEnpJE8O18-VzEj_NCLB7mMdCum1C86H_293M5o-4X_TDQjw)
+``` mermaid
+sequenceDiagram
+Frontend->>Server: Procurar Arquivo
+Server -->> Frontend: Descrição dos Arquivos
+loop SuperServer
+    Server->>Server: Sincronizar
+    Server -->> Server: Descrição dos arquivos
+end
+Frontend->>ClientDaemon: Buscar Arquivo Parcial
+ClientDaemon -->> Frontend: Arquivo Parcial
+ClientDaemon ->> Server: Publicar Arquivos
+```
+
 
 
 ```
